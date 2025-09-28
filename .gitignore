@@ -1,0 +1,103 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+.env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+.npm
+.eslintcache
+
+# Build outputs
+dist/
+build/
+out/
+
+# Logs
+*.log
+logs/
+*.out
+
+# Uploaded files (sensitive data)
+uploads/*.pptx
+uploads/*.ppt
+uploads/*.pptm
+uploads/*.potx
+uploads/*.potm
+uploads/*.ppsx
+uploads/*.ppsm
+
+# Keep uploads directory but ignore PowerPoint files
+!uploads/.gitkeep
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# Compiled binaries
+*.exe
+*.dll
+
+# Audio files that might be generated
+*.wav
+*.mp3
+*.ogg
+
+# Backup files
+*.bak
+*.backup
+*.orig
+
+# Environment variables
+.env
+.env.local
+.env.production
+.env.development
